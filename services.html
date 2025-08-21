@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services | Chamsite</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    
+    /* ===== Image Grid ===== */
+    .image-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 15px;
+      padding: 20px;
+    }
+
+    .image-gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease;
+    }
+
+    .image-gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    /* ===== Footer ===== */
+    footer {
+      text-align: center;
+      background: #333;
+      color: #fff;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Chamsite</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <section>
+    <h3>BEAUTY OF NATURE</h3>
+    <div class="services">
+      <div class="card">
+        <p>
+          Nature is beautiful in the sky, the trees, and the rivers around us.
+          It makes us feel calm and happy when we look at it.
+          Nature also gives us peace and reminds us to be thankful. 🌿🌅
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="image-gallery">
+    <img src="image/10.jpg" alt="Nature photo 1">
+    <img src="image/2.jpg" alt="Nature photo 2">
+    <img src="image/3.jpg" alt="Nature photo 3">
+    <img src="image/5.jpg" alt="Nature photo 4">
+    <img src="image/11.jpg" alt="Nature photo 5">
+    <img src="image/12.jpg" alt="Nature photo 6">
+    <img src="image/6.jpg" alt="Nature photo 7">
+    <img src="image/1.jpg" alt="Nature photo 8">
+    <img src="image/7.jpg" alt="Nature photo 9">
+    <img src="image/8.jpg" alt="Nature photo 10">
+    <img src="image/13.jpg" alt="Nature photo 13">
+    <img src="image/14.jpg" alt="Nature photo 14">
+  </div>
+
+  <footer>
+    <p>© 2025 Churghmeyn | Made with ewan</p>
+  </footer>
+</body>
+</html>
